@@ -2,7 +2,7 @@ Record terminal session.
 > Alternatives: [rec], [recSync].
 
 ```javascript
-asciinema.recSync([f], o, [o.input], [o.append], [o.raw], [o.overwrite], [o.command], [o.env], [o.title], [o.idleTimeLimit]);
+asciinema.recSync([f], [o]);
 // f:               output filename
 // o:               options
 // .input:          input javascript file

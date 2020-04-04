@@ -2,7 +2,7 @@ Updates time in asciicast file.
 > Alternatives: [retime], [retimeSync], [retimeData].
 
 ```javascript
-asciinema.retime(f, o, [o.input], [o.inputRate], [o.inputDelay], [o.outputRate], [o.outputDelay], [o.delay]);
+asciinema.retime(f, [o]);
 // f:             filename
 // o:             options
 // .input:        input text
