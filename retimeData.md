@@ -1,4 +1,5 @@
 Updates time in asciicast data.
+> Alternatives: [retime], [retimeSync], [retimeData].
 
 ```javascript
 asciinema.retimeData(d, o, [o.input], [o.inputRate], [o.inputDelay], [o.outputRate], [o.outputDelay], [o.delay]);
@@ -26,3 +27,7 @@ fs.writeFileSync('saved.cast', d);
 ### references
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
+
+[retime]: https://github.com/nodef/extra-asciinema/wiki/retime
+[retimeSync]: https://github.com/nodef/extra-asciinema/wiki/retimeSync
+[retimeData]: https://github.com/nodef/extra-asciinema/wiki/retimeData

@@ -1,4 +1,5 @@
 Print full output of recorded asciicast to a terminal.
+> Alternatives: [cat], [catSync].
 
 ```javascript
 asciinema.catSync(f);
@@ -16,3 +17,6 @@ asciinema.catSync('saved.cast');
 ### references
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
+
+[cat]: https://github.com/nodef/extra-asciinema/wiki/cat
+[catSync]: https://github.com/nodef/extra-asciinema/wiki/catSync

@@ -1,4 +1,5 @@
 Record terminal session.
+> Alternatives: [rec], [recSync].
 
 ```javascript
 asciinema.rec([f], o, [o.input], [o.append], [o.raw], [o.overwrite], [o.command], [o.env], [o.title], [o.idleTimeLimit], [fn]);
@@ -29,3 +30,6 @@ main();
 ### references
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
+
+[rec]: https://github.com/nodef/extra-asciinema/wiki/rec
+[recSync]: https://github.com/nodef/extra-asciinema/wiki/recSync
