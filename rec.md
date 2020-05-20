@@ -1,4 +1,4 @@
-Record terminal session.
+Record terminal session. [:running:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rec], [recSync].
 
 ```javascript
@@ -14,7 +14,7 @@ asciinema.rec([f], [o], [fn]);
 // .title:          file title 
 // .idleTimeLimit:  maximum idle tile
 // fn:              callback function (err, asciicast file)
-// --> asciicast file
+// --> asciicast file (promise)
 ```
 
 ```javascript
@@ -33,3 +33,7 @@ main();
 
 [rec]: https://github.com/nodef/extra-asciinema/wiki/rec
 [recSync]: https://github.com/nodef/extra-asciinema/wiki/recSync
+[:running:]: https://npm.runkit.com/@extra-asciinema/rec
+[:package:]: https://www.npmjs.com/package/@extra-asciinema/rec
+[:moon:]: https://www.npmjs.com/package/@extra-asciinema/rec.min
+[:ledger:]: https://unpkg.com/@extra-asciinema/rec/

@@ -1,4 +1,4 @@
-Upload recorded asciicast to asciinema.org site.
+Upload recorded asciicast to asciinema. [:running:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [upload], [uploadSync].
 
 ```javascript
@@ -20,3 +20,7 @@ asciinema.uploadSync('saved.cast');
 
 [upload]: https://github.com/nodef/extra-asciinema/wiki/upload
 [uploadSync]: https://github.com/nodef/extra-asciinema/wiki/uploadSync
+[:running:]: https://npm.runkit.com/@extra-asciinema/upload-sync
+[:package:]: https://www.npmjs.com/package/@extra-asciinema/upload-sync
+[:moon:]: https://www.npmjs.com/package/@extra-asciinema/upload-sync.min
+[:ledger:]: https://unpkg.com/@extra-asciinema/upload-sync/

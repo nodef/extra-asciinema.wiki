@@ -1,4 +1,4 @@
-Updates time in asciicast file.
+Updates time in asciicast file. [:running:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [retime], [retimeSync], [retimeData].
 
 ```javascript
@@ -11,6 +11,7 @@ asciinema.retime(f, [o]);
 // .outputRate:   output rate (0.1s)
 // .outputDelay:  output delay (0.1s)
 // .delay:        initial delay (0s)
+// --> promise
 ```
 
 ```javascript
@@ -29,3 +30,7 @@ await asciinema.retime('saved.cast', {inputDelay: 2});
 [retime]: https://github.com/nodef/extra-asciinema/wiki/retime
 [retimeSync]: https://github.com/nodef/extra-asciinema/wiki/retimeSync
 [retimeData]: https://github.com/nodef/extra-asciinema/wiki/retimeData
+[:running:]: https://npm.runkit.com/@extra-asciinema/retime
+[:package:]: https://www.npmjs.com/package/@extra-asciinema/retime
+[:moon:]: https://www.npmjs.com/package/@extra-asciinema/retime.min
+[:ledger:]: https://unpkg.com/@extra-asciinema/retime/

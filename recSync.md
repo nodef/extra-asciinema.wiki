@@ -1,8 +1,8 @@
-Record terminal session.
+Record terminal session. [:running:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rec], [recSync].
 
 ```javascript
-asciinema.recSync([f], [o]);
+asciinema.recSync(f, [o]);
 // f:               output filename
 // o:               options
 // .input:          input javascript file
@@ -29,3 +29,7 @@ asciinema.recSync('saved.cast', {input: 'example.js'});
 
 [rec]: https://github.com/nodef/extra-asciinema/wiki/rec
 [recSync]: https://github.com/nodef/extra-asciinema/wiki/recSync
+[:running:]: https://npm.runkit.com/@extra-asciinema/rec-sync
+[:package:]: https://www.npmjs.com/package/@extra-asciinema/rec-sync
+[:moon:]: https://www.npmjs.com/package/@extra-asciinema/rec-sync.min
+[:ledger:]: https://unpkg.com/@extra-asciinema/rec-sync/
