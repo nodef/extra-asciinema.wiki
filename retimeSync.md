@@ -2,6 +2,8 @@ Updates time in asciicast file. [:running:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [retime], [retimeSync], [retimeData].
 
+<br>
+
 ```javascript
 asciinema.retimeSync(f, [o]);
 // f:             filename
@@ -21,7 +23,11 @@ asciinema.retimeSync("saved.cast", {inputDelay: 2});
 // "saved.cast" is updated
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
 

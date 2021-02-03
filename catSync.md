@@ -2,6 +2,8 @@ Prints full output of recorded asciicast to a terminal. [:running:] [:package:] 
 
 > Alternatives: [cat], [catSync].
 
+<br>
+
 ```javascript
 asciinema.catSync(f);
 // f: filename
@@ -15,7 +17,11 @@ asciinema.catSync("saved.cast");
 // output in "saved.cast" file
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
 

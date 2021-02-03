@@ -2,6 +2,8 @@ Record terminal session. [:running:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [rec], [recSync].
 
+<br>
+
 ```javascript
 asciinema.recSync(f, [o]);
 // f:               output filename
@@ -24,7 +26,11 @@ asciinema.recSync("saved.cast", {input: "example.js"});
 // runs example.js interactively in node.js, saves "saved.cast"
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
 

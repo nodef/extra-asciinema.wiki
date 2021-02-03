@@ -2,6 +2,8 @@ Upload recorded asciicast to asciinema. [:running:] [:package:] [:moon:] [:ledge
 
 > Alternatives: [upload], [uploadSync].
 
+<br>
+
 ```javascript
 asciinema.uploadSync(f);
 // f: filename
@@ -15,7 +17,11 @@ asciinema.uploadSync("saved.cast");
 // asciicast URL
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [asciinema: Usage](https://asciinema.org/docs/usage)
 
