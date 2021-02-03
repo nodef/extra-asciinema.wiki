@@ -9,10 +9,10 @@ asciinema.upload(f, [fn]);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
 async function main() {
-await asciinema.upload('saved.cast');
+await asciinema.upload("saved.cast");
 // asciicast URL
 }
 main();

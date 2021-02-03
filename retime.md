@@ -15,10 +15,10 @@ asciinema.retime(f, [o]);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
 async function main() {
-await asciinema.retime('saved.cast', {inputDelay: 2});
+await asciinema.retime("saved.cast", {inputDelay: 2});
 // "saved.cast" is updated
 }
 ```

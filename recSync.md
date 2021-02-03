@@ -11,15 +11,15 @@ asciinema.recSync(f, [o]);
 // .overwrite:      overwrite existing file (true)
 // .command:        command to record (cat ${input} | node -i)
 // .env:            environment variables
-// .title:          file title 
+// .title:          file title
 // .idleTimeLimit:  maximum idle tile
 // --> asciicast file
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
-asciinema.recSync('saved.cast', {input: 'example.js'});
+asciinema.recSync("saved.cast", {input: "example.js"});
 // runs example.js interactively in node.js, saves "saved.cast"
 ```
 

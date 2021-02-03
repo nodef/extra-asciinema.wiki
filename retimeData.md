@@ -15,12 +15,12 @@ asciinema.retimeData(d, [o]);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
-const fs = require('fs');
+const asciinema = require("extra-asciinema");
+const fs = require("fs");
 
-var d = fs.readFileSync('saved.cast', 'utf8');
+var d = fs.readFileSync("saved.cast", "utf8");
 d = asciinema.retimeData(d, {inputDelay: 2});
-fs.writeFileSync('saved.cast', d);
+fs.writeFileSync("saved.cast", d);
 // "saved.cast" is updated
 ```
 

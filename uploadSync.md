@@ -8,9 +8,9 @@ asciinema.uploadSync(f);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
-asciinema.uploadSync('saved.cast');
+asciinema.uploadSync("saved.cast");
 // asciicast URL
 ```
 

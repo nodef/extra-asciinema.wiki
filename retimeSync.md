@@ -14,9 +14,9 @@ asciinema.retimeSync(f, [o]);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
-asciinema.retimeSync('saved.cast', {inputDelay: 2});
+asciinema.retimeSync("saved.cast", {inputDelay: 2});
 // "saved.cast" is updated
 ```
 

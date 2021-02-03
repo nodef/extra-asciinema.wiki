@@ -8,9 +8,9 @@ asciinema.catSync(f);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
-asciinema.catSync('saved.cast');
+asciinema.catSync("saved.cast");
 // output in "saved.cast" file
 ```
 

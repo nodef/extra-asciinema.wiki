@@ -11,17 +11,17 @@ asciinema.rec([f], [o], [fn]);
 // .overwrite:      overwrite existing file (true)
 // .command:        command to record (cat ${input} | node -i)
 // .env:            environment variables
-// .title:          file title 
+// .title:          file title
 // .idleTimeLimit:  maximum idle tile
 // fn:              callback function (err, asciicast file)
 // --> asciicast file (promise)
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
 async function main() {
-await asciinema.rec('saved.cast', {input: 'example.js'});
+await asciinema.rec("saved.cast", {input: "example.js"});
 // runs example.js interactively in node.js, saves "saved.cast"
 }
 main();

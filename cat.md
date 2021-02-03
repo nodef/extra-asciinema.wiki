@@ -9,10 +9,10 @@ asciinema.cat(f, [fn]);
 ```
 
 ```javascript
-const asciinema = require('extra-asciinema');
+const asciinema = require("extra-asciinema");
 
 async function main() {
-await asciinema.cat('saved.cast');
+await asciinema.cat("saved.cast");
 // output in "saved.cast" file
 }
 main();
