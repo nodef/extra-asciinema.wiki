@@ -1,4 +1,5 @@
 Record terminal session. [:running:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [rec], [recSync].
 
 ```javascript

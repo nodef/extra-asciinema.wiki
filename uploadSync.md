@@ -1,4 +1,5 @@
 Upload recorded asciicast to asciinema. [:running:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [upload], [uploadSync].
 
 ```javascript

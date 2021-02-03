@@ -1,4 +1,5 @@
 Print full output of recorded asciicast to a terminal. [:running:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [cat], [catSync].
 
 ```javascript
