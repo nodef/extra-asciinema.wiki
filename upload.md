@@ -1,4 +1,12 @@
-Upload recorded asciicast to asciinema. [:running:] [:package:] [:moon:] [:ledger:]
+Uploads recorded asciicast to asciinema.org site.
+[:package:](https://www.npmjs.com/package/@extra-asciinema/upload)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-asciinema)
+[:running:](https://npm.runkit.com/@extra-asciinema/upload)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-asciinema/upload.min)
+[:scroll:](https://unpkg.com/@extra-asciinema/upload/)
+[:newspaper:](https://nodef.github.io/extra-asciinema/)
+[:blue_book:](https://github.com/nodef/extra-asciinema/wiki/)
 
 > Alternatives: [upload], [uploadSync].
 
@@ -8,7 +16,7 @@ Upload recorded asciicast to asciinema. [:running:] [:package:] [:moon:] [:ledge
 asciinema.upload(f, [fn]);
 // f:  filename
 // fn: callback (err, asciicast URL)
-// --> asciicast URL (promise)
+// → asciicast URL (promise)
 ```
 
 ```javascript
@@ -31,7 +39,3 @@ main();
 
 [upload]: https://github.com/nodef/extra-asciinema/wiki/upload
 [uploadSync]: https://github.com/nodef/extra-asciinema/wiki/uploadSync
-[:running:]: https://npm.runkit.com/@extra-asciinema/upload
-[:package:]: https://www.npmjs.com/package/@extra-asciinema/upload
-[:moon:]: https://www.npmjs.com/package/@extra-asciinema/upload.min
-[:ledger:]: https://unpkg.com/@extra-asciinema/upload/

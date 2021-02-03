@@ -1,4 +1,12 @@
-Prints full output of recorded asciicast to a terminal. [:running:] [:package:] [:moon:] [:ledger:]
+Prints full output of recorded asciicast to a terminal.
+[:package:](https://www.npmjs.com/package/@extra-asciinema/cat-sync)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-asciinema)
+[:running:](https://npm.runkit.com/@extra-asciinema/cat-sync)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-asciinema/cat-sync.min)
+[:scroll:](https://unpkg.com/@extra-asciinema/cat-sync/)
+[:newspaper:](https://nodef.github.io/extra-asciinema/)
+[:blue_book:](https://github.com/nodef/extra-asciinema/wiki/)
 
 > Alternatives: [cat], [catSync].
 
@@ -7,7 +15,7 @@ Prints full output of recorded asciicast to a terminal. [:running:] [:package:] 
 ```javascript
 asciinema.catSync(f);
 // f: filename
-// --> full output (including all escape sequences)
+// → full output (including all escape sequences)
 ```
 
 ```javascript
@@ -27,7 +35,3 @@ asciinema.catSync("saved.cast");
 
 [cat]: https://github.com/nodef/extra-asciinema/wiki/cat
 [catSync]: https://github.com/nodef/extra-asciinema/wiki/catSync
-[:running:]: https://npm.runkit.com/@extra-asciinema/cat-sync
-[:package:]: https://www.npmjs.com/package/@extra-asciinema/cat-sync
-[:moon:]: https://www.npmjs.com/package/@extra-asciinema/cat-sync.min
-[:ledger:]: https://unpkg.com/@extra-asciinema/cat-sync/

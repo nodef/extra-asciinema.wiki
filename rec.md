@@ -1,4 +1,12 @@
-Record terminal session. [:running:] [:package:] [:moon:] [:ledger:]
+Records terminal session.
+[:package:](https://www.npmjs.com/package/@extra-asciinema/rec)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-asciinema)
+[:running:](https://npm.runkit.com/@extra-asciinema/rec)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-asciinema/rec.min)
+[:scroll:](https://unpkg.com/@extra-asciinema/rec/)
+[:newspaper:](https://nodef.github.io/extra-asciinema/)
+[:blue_book:](https://github.com/nodef/extra-asciinema/wiki/)
 
 > Alternatives: [rec], [recSync].
 
@@ -17,7 +25,7 @@ asciinema.rec([f], [o], [fn]);
 // .title:          file title
 // .idleTimeLimit:  maximum idle tile
 // fn:              callback function (err, asciicast file)
-// --> asciicast file (promise)
+// → asciicast file (promise)
 ```
 
 ```javascript
@@ -40,7 +48,3 @@ main();
 
 [rec]: https://github.com/nodef/extra-asciinema/wiki/rec
 [recSync]: https://github.com/nodef/extra-asciinema/wiki/recSync
-[:running:]: https://npm.runkit.com/@extra-asciinema/rec
-[:package:]: https://www.npmjs.com/package/@extra-asciinema/rec
-[:moon:]: https://www.npmjs.com/package/@extra-asciinema/rec.min
-[:ledger:]: https://unpkg.com/@extra-asciinema/rec/

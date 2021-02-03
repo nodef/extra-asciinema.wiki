@@ -1,4 +1,12 @@
-Updates time in asciicast file. [:running:] [:package:] [:moon:] [:ledger:]
+Updates time in asciicast file.
+[:package:](https://www.npmjs.com/package/@extra-asciinema/retime-sync)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-asciinema)
+[:running:](https://npm.runkit.com/@extra-asciinema/retime-sync)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-asciinema/retime-sync.min)
+[:scroll:](https://unpkg.com/@extra-asciinema/retime-sync/)
+[:newspaper:](https://nodef.github.io/extra-asciinema/)
+[:blue_book:](https://github.com/nodef/extra-asciinema/wiki/)
 
 > Alternatives: [retime], [retimeSync], [retimeData].
 
@@ -34,7 +42,3 @@ asciinema.retimeSync("saved.cast", {inputDelay: 2});
 [retime]: https://github.com/nodef/extra-asciinema/wiki/retime
 [retimeSync]: https://github.com/nodef/extra-asciinema/wiki/retimeSync
 [retimeData]: https://github.com/nodef/extra-asciinema/wiki/retimeData
-[:running:]: https://npm.runkit.com/@extra-asciinema/retime-sync
-[:package:]: https://www.npmjs.com/package/@extra-asciinema/retime-sync
-[:moon:]: https://www.npmjs.com/package/@extra-asciinema/retime-sync.min
-[:ledger:]: https://unpkg.com/@extra-asciinema/retime-sync/
